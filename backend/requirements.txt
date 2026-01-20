@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+librosa
+pydub
+numpy
+soundfile
+python-multipart
