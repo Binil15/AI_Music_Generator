@@ -21,10 +21,6 @@ def fetch_songs(tags):
     }
 
     response = requests.get(url, params=params)
-
-    print("Jamendo URL:", response.url)
-    print("Jamendo RAW JSON:", response.json())
-
     data = response.json()
 
 
