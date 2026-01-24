@@ -13,6 +13,7 @@ os.makedirs(OUTPUT_FOLDER, exist_ok=True)
 def separate_stems(song_path):
 
     command = [
+        "python",
         "demucs",
         "-n", "htdemucs",
         song_path,
